@@ -98,6 +98,4 @@ Potential improvements include:
 * Add clear warnings that AI responses may be inaccurate and require professional verification.
 
 ## Author
-Sara Dahif
-
-Developed as part of a Data Science learning project to apply Python programming, data manipulation, application development, and AI integration to a practical use case.
+Sara Dhaif
