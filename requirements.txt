@@ -1,7 +1,4 @@
 streamlit
 openai
-datetime
 pandas
-csv
-dotenv
-os
+python-dotenv
